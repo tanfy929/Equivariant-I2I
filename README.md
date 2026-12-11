@@ -75,7 +75,15 @@ python train.py --model cycle_gan --name winter2summer_train --dataroot "$DATA" 
 
 ### Multi-contrast MRI translation
 
-The MRI archive contains one generator for each architecture. Load `HyperGAN.pth` with [HyperGAN](MRI_translation/HyperGAN), `EQ-HyperGAN.pth` with [EQ-HyperGAN](MRI_translation/EQ-HyperGAN), and `TLEQ-HyperGAN.pth` with the [bicubic TLEQ-HyperGAN implementation](MRI_translation/TLEQ-HyperGAN-bicubic). The [Fourier implementation](MRI_translation/TLEQ-HyperGAN) uses the separate `EDgan_state_181.pth` checkpoint included in that directory.
+From the repository root, run `unzip mri-translation.zip -d MRI_translation`. This places the three checkpoints in the locations used by the corresponding `Run_EGC.py` test routines.
+
+| Model implementation | Checkpoint in its `checkpoint/` directory |
+| --- | --- |
+| [HyperGAN](MRI_translation/HyperGAN) | `EDgan_state_170.pth` |
+| [EQ-HyperGAN](MRI_translation/EQ-HyperGAN) | `EDgan_state_192.pth` |
+| [TLEQ-HyperGAN (bicubic basis)](MRI_translation/TLEQ-HyperGAN-bicubic) | `EDgan_state_179.pth` |
+
+The [Fourier implementation](MRI_translation/TLEQ-HyperGAN) uses the separate `EDgan_state_181.pth` checkpoint included in that directory. For evaluation on BraTS 2019, the test routines expect preprocessed volumes and `dataInfo.txt` under `MRI_translation/BraTS_new/`.
 
 ### Image restoration
 
