@@ -121,12 +121,11 @@ python main.py --model edsr_newbconv --scale 2 --pre_train ../experiment/edsr_fc
 If you use this work, please cite our paper.
 
 ```bibtex
-@article{tan2026equivarianti2i,
-  title   = {Image-to-Image Translation Framework Embedded with Rotation Symmetry Priors},
-  author  = {Tan, Feiyu and Yang, Heran and Duan, Qihong and Ye, Kai and Xie, Qi and Meng, Deyu},
-  journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
-  year    = {2026},
-  url     = {https://arxiv.org/abs/2604.12805}
+@article{tan2026image,
+  title={Image-to-Image Translation Framework Embedded with Rotation Symmetry Priors},
+  author={Tan, Feiyu and Yang, Heran and Duan, Qihong and Ye, Kai and Xie, Qi and Meng, Deyu},
+  journal={arXiv preprint arXiv:2604.12805},
+  year={2026}
 }
 ```
 
