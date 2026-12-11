@@ -75,7 +75,7 @@ python train.py --model cycle_gan --name winter2summer_train --dataroot "$DATA" 
 
 ### Multi-contrast MRI translation
 
-The [MRI implementation](MRI_translation) includes HyperGAN, EQ-HyperGAN and TLEQ-HyperGAN. The MRI archive contains a separate generator checkpoint for each of the three architectures. Use the matching model directory when loading a checkpoint.
+The MRI archive contains one generator for each architecture. Load `HyperGAN.pth` with [HyperGAN](MRI_translation/HyperGAN), `EQ-HyperGAN.pth` with [EQ-HyperGAN](MRI_translation/EQ-HyperGAN), and `TLEQ-HyperGAN.pth` with the [bicubic TLEQ-HyperGAN implementation](MRI_translation/TLEQ-HyperGAN-bicubic). The [Fourier implementation](MRI_translation/TLEQ-HyperGAN) uses the separate `EDgan_state_181.pth` checkpoint included in that directory.
 
 ### Image restoration
 
