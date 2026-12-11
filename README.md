@@ -6,11 +6,11 @@ Feiyu Tan, Heran Yang, Qihong Duan, Kai Ye, Qi Xie, and Deyu Meng
 
 ## 💡 Motivation
 
-![Fig. 4. Two patches on a cup rim viewed at an angle, before and after a change of coordinates.](https://raw.githubusercontent.com/tanfy929/ImageFolder/452febd7338e17c4bac29572ce1e96e07c08dddb/Equivariant-I2I/cup_xq.png)
+![Two patches on a cup rim viewed at an angle, before and after a change of coordinates.](https://raw.githubusercontent.com/tanfy929/ImageFolder/452febd7338e17c4bac29572ce1e96e07c08dddb/Equivariant-I2I/cup_xq.png)
 
-As shown on the left side of Fig. 4, two image patches extracted from the rim of the cup clearly exhibit correlated structures. However, due to the shooting perspective, differences in curvature and thickness arise between them, making it impossible to characterize their symmetry through simple rotation transformations.
+As shown on the left side of the figure above, two image patches extracted from the rim of the cup clearly exhibit correlated structures. However, due to the shooting perspective, differences in curvature and thickness arise between them, making it impossible to characterize their symmetry through simple rotation transformations.
 
-As shown on the right side of Fig. 4, adopting proper affine operations (rotation and scaling) can well restore the strict rotation symmetry between the image patches. Building upon this insight, we propose a transformation-learnable equivariant convolution (TL-Conv) to preserve structural symmetry priors under an adaptively learned transformation group.
+As shown on the right side of the figure above, adopting proper affine operations (rotation and scaling) can well restore the strict rotation symmetry between the image patches. Building upon this insight, we propose a transformation-learnable equivariant convolution (TL-Conv) to preserve structural symmetry priors under an adaptively learned transformation group.
 
 ## Method
 
